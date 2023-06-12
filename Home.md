@@ -10,3 +10,7 @@ The following URLs are redirected:
 * `$ addweb/library.html`
 * `$ g.commit Update version`
 * `$ n.version.patch` & `$ push`
+
+### Issues
+* docs/contents/command.md が古く、--prefixとかも残っている.
+* lib/sarch_db_name.js の先頭行のrequire()にconstを付けると、なぜか動かなくなる.
