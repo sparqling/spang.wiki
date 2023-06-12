@@ -3,7 +3,7 @@ The following URLs are redirected:
 * https://purl.org/net/spang/library/ (partial)
 * https://purl.org/spang
 
-### Memo for repository maintenance
+### Maintenance
 * `$ n.run browserify` & `$ up`
 * Edit files
   * `web/library.html` (change commit ID)
