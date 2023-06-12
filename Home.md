@@ -14,3 +14,5 @@ The following URLs are redirected:
 ### Issues
 * docs/contents/command.md が古く、--prefixとかも残っている.
 * lib/sarch_db_name.js の先頭行のrequire()にconstを付けると、なぜか動かなくなる.
+* aliasの利用がかなり便利であることが分かってきた.
+  * 問題は、スクリプトの中でspangを呼び出すと、~/.spang/alias の場所が認識できなくなり、エイリアスが使えないこと.
