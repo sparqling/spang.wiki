@@ -1,7 +1,7 @@
 ### URLs
 The following URLs are redirected:
-* https://purl.org/spang => https://spang.dbcls.jp
-* https://purl.org/net/spang => https://spang.dbcls.jp
+* https://purl.org/spang
+* https://purl.org/net/spang
 * https://purl.org/net/spang/library/ (partial) => https://spang.dbcls.jp/library/
 
 ### Maintenance
