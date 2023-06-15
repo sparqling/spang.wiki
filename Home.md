@@ -20,6 +20,7 @@ The following URLs are redirected:
   * 問題は、スクリプトの中でspangを呼び出すと、~/.spang/alias の場所が認識できなくなり、エイリアスが使えないこと.
 * パラメータ置換だけなら、実は構文解析は必要ないのではないか。`${hoge}`をMustashで置換すれば。
   * 構文解析が必要なのは、formatterと、あと関数は置換とか。
+* nexeでバイナリ化を試したが、なぜかうまく動かなかった。
 
 sparql-bench
 * GETがデフォルトの理由は？: `spang-bench --method GET`
