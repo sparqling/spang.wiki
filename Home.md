@@ -8,7 +8,7 @@ The following URLs are redirected:
 * `$ n.run browserify` & `$ up`
 * Edit files
   * `web/library.html` (change commit ID)
-* `$ addweb/library.html`
+* `$ add web/library.html`
 * `$ g.commit Update version`
 * `$ n.version.patch` & `$ push`
 
