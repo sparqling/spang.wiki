@@ -21,6 +21,8 @@ The following URLs are redirected:
 * パラメータ置換だけなら、実は構文解析は必要ないのではないか。`${hoge}`をMustashで置換すれば。
   * 構文解析が必要なのは、formatterと、あと関数は置換とか。
 * nexeでバイナリ化を試したが、なぜかうまく動かなかった。
+* error handing for unsupported Jena output format
+* Dynamically select output columns (variables in projection)
 
 sparql-bench
 * GETがデフォルトの理由は？: `spang-bench --method GET`
