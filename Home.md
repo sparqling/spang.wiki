@@ -23,4 +23,4 @@ The following URLs are redirected:
 
 sparql-bench
 * GETがデフォルトの理由は？: `spang-bench --method GET`
-* 答え合わせの場所: `query/*.rq` の答えの場所を `query-formatted/*.rq` にすることはできるか?
+* 答え合わせの場所を変えることはできるか？: `query/*.rq` => `query-formatted/*.rq`
