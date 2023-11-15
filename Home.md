@@ -13,6 +13,8 @@ The following URLs are redirected:
 * `$ n.version.patch` & `$ push`
 
 ### Issues
+* 4000個以上をVALUESに入れない方が良い。
+  * 4000個ずつに区切って、複数回クエリを発行する。
 * docs/contents/command.md をアップデートする。
   * 情報が古く、`--prefix`とかも残っている
 * lib/sarch_db_name.js の先頭行のrequire()にconstを付けたら、動かなくなった。
